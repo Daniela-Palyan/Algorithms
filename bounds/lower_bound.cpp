@@ -1,5 +1,6 @@
 #include <iostream>
 #include <iterator>
+#include <vector>
 
 template <typename Iterator, typename T>
 Iterator my_lower_bound(Iterator left, Iterator right, const T& target) {
